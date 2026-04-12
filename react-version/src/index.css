@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+
+.hero-overlay {
+  background: linear-gradient(135deg, rgba(15,23,42,0.92) 0%, rgba(27,42,74,0.85) 60%, rgba(217,119,6,0.35) 100%);
+}
